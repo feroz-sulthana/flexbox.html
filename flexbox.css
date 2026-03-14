@@ -1,0 +1,53 @@
+.container{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+    padding: 20px;
+    background:linear-gradient(blue,pink,red,yellow,grey);
+    
+    
+}
+.card1{
+    
+    background-color: black;
+    box-shadow: 0 2px 8px rgba(0, 0,0,0.2);
+    text-align: center;
+    padding: 15px;
+    color: white;
+    border-radius: 10px;
+
+}
+.card1 h1{
+  
+   
+    transition: 0.4s;
+}
+
+.card1:hover h1{
+    text-transform: uppercase ;
+}
+.card1 img{
+    width: 100%;
+}
+.card1 img:hover{
+    width: 50%;
+    border-radius: 5px;
+  
+    margin: auto;
+    display: block;
+    transition: scale(1);
+}
+button{
+    border-radius: 10px;
+    background-color: black;
+    color: silver;
+    font-size: 20px;
+    text-decoration: none;  
+    
+}
+.card1 p{
+    color: black;
+}
+.card1:hover p{
+    background-color: silver;
+}
